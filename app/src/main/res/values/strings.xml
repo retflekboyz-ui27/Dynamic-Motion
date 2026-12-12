@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Dynamic Motion</string>
+    <string name="service_notification_channel_name">Dynamic Motion Service</string>
+    <string name="service_notification_channel_desc">Keeps the Dynamic Island floating overlay active</string>
+    <string name="service_notification_title">Dynamic Motion Active</string>
+    <string name="service_notification_text">Monitoring notifications and live activities locally</string>
+    <string name="cd_dynamic_island">Dynamic Motion Island</string>
+    <string name="cd_nav_home">Home</string>
+    <string name="cd_nav_customize">Customize</string>
+    <string name="cd_nav_settings">Settings</string>
+    <string name="accessibility_service_desc">Aligns the Dynamic Motion capsule cleanly with the system status bar and improves background overlay stability.</string>
+</resources>
